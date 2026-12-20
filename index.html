@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Веб-дизайн и разработка · Портфолио</title>
+<meta name="description" content="Интерактивные концепты сайтов для загородного отеля, бренда наушников и пекарни.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="star" viewBox="0 0 40 40"><path d="M20 5V35M7 12.5L33 27.5M7 27.5L33 12.5" stroke="currentColor" stroke-width="9" stroke-linecap="round"/></symbol></svg>
+<header class="wrap"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#star"/></svg><span>webfolio</span></a>
+<nav><a href="#work">Проекты</a><a href="#services">Услуги</a><a href="#process">Как работаю</a></nav>
+<a class="pill" href="#contact">Обсудить проект</a></header>
+<main>
+<section class="hero wrap">
+<div class="copy">
+<div class="state"><i></i> Принимаю заказы</div>
+<h1>Веб-дизайн<br>и разработка<span>.</span></h1>
+<p>Создаю сайты для бизнеса и личных брендов. Продумываю структуру, рисую макет и пишу код.</p>
+<a class="pill blue" href="#work">Смотреть проекты</a>
+</div>
+<div class="art"><img src="star.webp" width="1280" height="1280" fetchpriority="high" alt=""></div>
+</section>
+<section class="wrap" id="work">
+<div class="heading"><h2>Избранные проекты</h2><div class="how"><span>Ведите курсором по модели</span><span>Проведите пальцем по модели</span><button id="motion" aria-label="Приостановить вращение"></button></div></div>
+<div class="tiles">
+<button data-show="cabin" aria-label="Открыть концепт Тишь и фотографии"><span class="poster cabinView"></span><b>Тишь</b><span>Сайт загородного отеля</span></button>
+<button data-show="sound" aria-label="Открыть концепт VOLT и фотографии"><span class="poster soundView"></span><b>Volt Audio</b><span>Промостраница наушников</span></button>
+<button data-show="bread" aria-label="Открыть концепт Булка и фотографии"><span class="poster breadView"></span><b>Булка</b><span>Витрина с меню и корзиной</span></button>
+</div>
+<p class="gallery-note">Демонстрационные концепты. Откройте проект, чтобы посмотреть фото и попробовать сайт.</p>
+</section>
+<section class="wrap split" id="services"><h2>Услуги</h2><div>
+<details open><summary>Лендинг</summary><p>Соберу на одной странице предложение, примеры и ответы на вопросы. Покажу посетителю, как записаться или оставить заявку.</p></details>
+<details><summary>Сайт компании</summary><p>Разделю услуги по страницам, оформлю кейсы и контакты. Настрою навигацию, чтобы клиент нашёл нужную услугу с телефона.</p></details>
+<details><summary>Каталог товаров</summary><p>Сделаю карточки с ценами, выбор вариантов и корзину. Обсудим, куда передавать заказ и как обновлять ассортимент.</p></details>
+</div></section>
+<section class="wrap split" id="process"><h2>Как работаю</h2><div class="steps">
+<h3>Сначала обсуждаем задачу</h3><p>Выясняю, кто придёт на сайт и что ему нужно сделать. До начала работы согласуем объём, цену и сроки.</p>
+<h3>Показываю первый экран</h3><p>Предлагаю структуру и визуальное направление. Вы смотрите макет, мы вносим правки и переходим к остальным страницам.</p>
+<h3>Собираю и проверяю сайт</h3><p>Проверяю кнопки, формы и вёрстку на разных экранах. После согласования передаю файлы и помогаю с запуском.</p>
+</div></section>
+<section class="wrap" id="contact"><div class="bottom">
+<svg aria-hidden="true"><use href="#star"/></svg>
+<h2>Обсудим проект?</h2>
+<p>Расскажите о задаче в чате, где получили портфолио.<br>Для начала можно скопировать шаблон сообщения.</p>
+<button class="pill" id="brief">Скопировать шаблон</button>
+<textarea id="message" aria-label="Шаблон сообщения" hidden readonly>Здравствуйте! Мне нужен сайт для … 
+Главная задача сайта — … 
+Примеры, которые нравятся — … 
+Уже есть (тексты, фото, макет) — … 
+Желаемый срок — … 
+Какой бюджет и сроки вы предложите?</textarea><span class="result" role="status"></span>
+</div></section>
+</main>
+<footer class="wrap"><span>Веб-дизайн и разработка · 2026</span><a href="#top">Наверх</a></footer>
+<dialog aria-labelledby="modalName">
+<div class="toolbar"><b id="modalName"></b><button id="close" aria-label="Закрыть">×</button></div>
+<div id="inside"></div>
+</dialog>
+<template id="cabin">
+<section class="demo forest"><div class="cover cabin"><div class="mark">Тишь</div><div>Дома в лесу · Карелия</div></div>
+<div class="panel"><h2>Выходные среди сосен</h2><p>Панорамные окна, камин и своя терраса. Дом для двоих, от 7 500 ₽ за ночь.</p>
+<div class="line"><label for="nights">Количество ночей</label><select id="nights"></select></div>
+<label class="line">Баня на вечер · 3 000 ₽<input type="checkbox" id="sauna"></label>
+<div class="total">За весь отдых <output id="stay"></output></div></div></section>
+</template>
+<template id="sound">
+<section class="demo audio"><div class="cover sound"><div class="mark">VOLT<span>®</span></div><div class="micro">AUDIO SYSTEMS</div></div>
+<div class="panel"><h2>Выберите модель</h2>
+<div class="switch"><button data-model="0" aria-pressed="true">Air</button><button data-model="1" aria-pressed="false">Air Pro</button></div>
+<div id="spec" aria-live="polite"></div></div></section></template>
+<template id="bread">
+<section class="demo pastry"><div class="cover bread"><div class="mark">Булка</div></div>
+<div class="panel"><h2>Свежее к завтраку</h2><p>Соберите коробку круассанов с собой.</p>
+<div id="menu"></div><div class="total">В корзине <output id="total"></output></div></div></section></template>
+<script src="orbit.js"></script>
+<script src="app.js"></script>
+</body></html>
