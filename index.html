@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Веб-дизайн и разработка · Портфолио</title>
-<meta name="description" content="Интерактивные концепты сайтов для загородного отеля, бренда наушников и пекарни.">
+<meta name="description" content="Интерактивные концепты сайтов для загородного отеля, бренда наушников и магазина фотокамер.">
 <meta name="theme-color" content="#0b0b0d">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body id="top">
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="star" viewBox="0 0 40 40"><path d="M20 5V35M7 12.5L33 27.5M7 27.5L33 12.5" stroke="currentColor" stroke-width="9" stroke-linecap="round"/></symbol></svg>
@@ -21,14 +21,14 @@
 <p>Создаю сайты для бизнеса и личных брендов. Продумываю структуру, рисую макет и пишу код.</p>
 <a class="pill blue" href="#work">Смотреть проекты</a>
 </div>
-<div class="art"><img src="star.webp" width="1280" height="1280" fetchpriority="high" alt=""></div>
+<div class="art still" aria-hidden="true"><img src="star.webp?v=3" width="1200" height="1200" fetchpriority="high" alt=""></div>
 </section>
 <section class="wrap" id="work">
 <div class="heading"><h2>Избранные проекты</h2><div class="how"><span>Ведите курсором по модели</span><span>Проведите пальцем по модели</span><button id="motion" aria-label="Приостановить вращение"></button></div></div>
 <div class="tiles">
-<button data-show="cabin" aria-label="Открыть концепт Тишь и фотографии"><span class="poster cabinView"></span><b>Тишь</b><span>Сайт загородного отеля</span></button>
-<button data-show="sound" aria-label="Открыть концепт VOLT и фотографии"><span class="poster soundView"></span><b>Volt Audio</b><span>Промостраница наушников</span></button>
-<button data-show="bread" aria-label="Открыть концепт Булка и фотографии"><span class="poster breadView"></span><b>Булка</b><span>Витрина с меню и корзиной</span></button>
+<div class="project"><button data-show="cabin" aria-label="Открыть концепт Тишь и фотографии"><span class="poster cabinView"></span><b>Тишь</b><span>Сайт загородного отеля</span></button></div>
+<div class="project"><button data-show="sound" aria-label="Открыть концепт VOLT и фотографии"><span class="poster soundView"></span><b>Volt Audio</b><span>Промостраница наушников</span></button></div>
+<div class="project"><button data-show="camera" aria-label="Открыть концепт Forma 35 и фотографии"><span class="poster cameraView"></span><b>Forma 35</b><span>Магазин плёночных камер</span></button></div>
 </div>
 <p class="gallery-note">Демонстрационные концепты. Откройте проект, чтобы посмотреть фото и попробовать сайт.</p>
 </section>
@@ -72,10 +72,10 @@
 <div class="panel"><h2>Выберите модель</h2>
 <div class="switch"><button data-model="0" aria-pressed="true">Air</button><button data-model="1" aria-pressed="false">Air Pro</button></div>
 <div id="spec" aria-live="polite"></div></div></section></template>
-<template id="bread">
-<section class="demo pastry"><div class="cover bread"><div class="mark">Булка</div></div>
-<div class="panel"><h2>Свежее к завтраку</h2><p>Соберите коробку круассанов с собой.</p>
+<template id="camera">
+<section class="demo gear"><div class="cover camera"><div class="mark">Forma 35</div></div>
+<div class="panel"><h2>Соберите комплект</h2><p>Плёночная камера с объективом 40 мм, плёнка и аксессуары.</p>
 <div id="menu"></div><div class="total">В корзине <output id="total"></output></div></div></section></template>
-<script src="orbit.js"></script>
-<script src="app.js"></script>
+<script src="orbit.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body></html>

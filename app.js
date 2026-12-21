@@ -16,8 +16,8 @@ sound(){
  }
  controls.forEach((b,i)=>b.onclick=()=>select(i));select(0)
 },
-bread(){
- let items=[['Классический',160,0],['Миндальный',250,0],['С шоколадом',220,0]];
+camera(){
+ let items=[['Камера Forma 35',18900,0],['Плёнка ISO 400',1290,0],['Кожаный ремень',1790,0]];
  function refresh(){$('#total').textContent=items.reduce((sum,m)=>sum+m[2],0)+' шт. · '+rub(items.reduce((sum,m)=>sum+m[1]*m[2],0))}
  items.forEach(item=>{
  let row=document.createElement('div');row.className='line';
